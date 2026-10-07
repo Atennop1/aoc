@@ -1,22 +1,22 @@
-# aoc
+# Advent of Code
 
 This repository contains my solutions to Advent of Code problems throughout the years, as well as logs with problems which I did manage to solve and which I didn't (+ and - respectively). 
 
-## 2025 progress
+### 2025 progress
 
 My first Advent of Code. Solved _almost_ everything but failed on 9th day because of a huge difficulty spike.
 
 | Day    | Puzzle Name         | Part 1  | Part 2  | Solution              |
 | :----- | :------------------ | :-----: | :-----: | :-------------------- | 
-| **1**  | Secret Entrance     |  **+**  |  **+**  | [2025/01](./2025/01/) | 
-| **2**  | Gift Shop           |  **+**  |  **+**  | [2025/02](./2025/02/) | 
-| **3**  | Lobby               |  **+**  |  **+**  | [2025/03](./2025/03/) | 
-| **4**  | Printing Department |  **+**  |  **+**  | [2025/04](./2025/04/) | 
-| **5**  | Cafeteria           |  **+**  |  **+**  | [2025/05](./2025/05/) | 
-| **6**  | Trash Compactor     |  **+**  |  **+**  | [2025/06](./2025/06/) | 
-| **7**  | Laboratories        |  **+**  |  **+**  | [2025/07](./2025/07/) | 
-| **8**  | Playground          |  **+**  |  **+**  | [2025/08](./2025/08/) | 
-| **9**  | Movie Theater       |  **+**  |  **-**  | [2025/09](./2025/09/) | 
-| **10** | Factory             |  **-**  |  **-**  | [2025/10](./2025/10/) | 
-| **11** | Reactor             |  **+**  |  **+**  | [2025/11](./2025/11/) | 
-| **12** | Christmas Tree Farm |  **-**  |         | [2025/12](./2025/12/) | 
+| **1**  | Secret Entrance     |  **+**  |  **+**  | [**2025/01**](./2025/01/) | 
+| **2**  | Gift Shop           |  **+**  |  **+**  | [**2025/02**](./2025/02/) | 
+| **3**  | Lobby               |  **+**  |  **+**  | [**2025/03**](./2025/03/) | 
+| **4**  | Printing Department |  **+**  |  **+**  | [**2025/04**](./2025/04/) | 
+| **5**  | Cafeteria           |  **+**  |  **+**  | [**2025/05**](./2025/05/) | 
+| **6**  | Trash Compactor     |  **+**  |  **+**  | [**2025/06**](./2025/06/) | 
+| **7**  | Laboratories        |  **+**  |  **+**  | [**2025/07**](./2025/07/) | 
+| **8**  | Playground          |  **+**  |  **+**  | [**2025/08**](./2025/08/) | 
+| **9**  | Movie Theater       |  **+**  |  **-**  | [**2025/09**](./2025/09/) | 
+| **10** | Factory             |  **-**  |  **-**  | [**2025/10**](./2025/10/) | 
+| **11** | Reactor             |  **+**  |  **+**  | [**2025/11**](./2025/11/) | 
+| **12** | Christmas Tree Farm |  **-**  |         | [**2025/12**](./2025/12/) | 
