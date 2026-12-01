@@ -6,8 +6,8 @@ This repository contains my solutions to Advent of Code problems throughout the 
 
 My first Advent of Code. Solved _almost_ everything but failed on 9th day because of a huge difficulty spike.
 
-| Day    | Puzzle Name         | Part 1  | Part 2  | Solution              |
-| :----- | :------------------ | :-----: | :-----: | :-------------------- | 
+| Day    | Puzzle Name         | Part 1  | Part 2  | Solution                  |
+| :----- | :------------------ | :-----: | :-----: | :------------------------ | 
 | **1**  | Secret Entrance     |  **+**  |  **+**  | [**2025/01**](./2025/01/) | 
 | **2**  | Gift Shop           |  **+**  |  **+**  | [**2025/02**](./2025/02/) | 
 | **3**  | Lobby               |  **+**  |  **+**  | [**2025/03**](./2025/03/) | 
@@ -20,3 +20,11 @@ My first Advent of Code. Solved _almost_ everything but failed on 9th day becaus
 | **10** | Factory             |  **-**  |  **-**  | [**2025/10**](./2025/10/) | 
 | **11** | Reactor             |  **+**  |  **+**  | [**2025/11**](./2025/11/) | 
 | **12** | Christmas Tree Farm |  **-**  |         | [**2025/12**](./2025/12/) | 
+
+### 2026 progress
+
+My second Advent of Code. Solving now, very excited.
+
+| Day    | Puzzle Name | Part 1  | Part 2  | Solution                  |
+| :----- | :---------- | :-----: | :-----: | :------------------------ | 
+| **1**  | Dusty Shed  |  **+**  |  **+**  | [**2026/01**](./2026/01/) | 
