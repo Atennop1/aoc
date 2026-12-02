@@ -25,6 +25,7 @@ My first Advent of Code. Solved _almost_ everything but failed on 9th day becaus
 
 My second Advent of Code. Solving now, very excited.
 
-| Day    | Puzzle Name | Part 1  | Part 2  | Solution                  |
-| :----- | :---------- | :-----: | :-----: | :------------------------ | 
-| **1**  | Dusty Shed  |  **+**  |  **+**  | [**2026/01**](./2026/01/) | 
+| Day    | Puzzle Name          | Part 1  | Part 2  | Solution                  |
+| :----- | :------------------- | :-----: | :-----: | :------------------------ | 
+| **1**  | Dusty Shed           |  **+**  |  **+**  | [**2026/01**](./2026/01/) | 
+| **2**  | Fulminating Farmland |  **+**  |  **+**  | [**2026/02**](./2026/02/) | 
