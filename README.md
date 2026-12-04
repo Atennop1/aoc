@@ -30,3 +30,4 @@ My second Advent of Code. Solving now, very excited.
 | **1**  | Dusty Shed           |  **+**  |  **+**  | [**2026/01**](./2026/01/) | 
 | **2**  | Fulminating Farmland |  **+**  |  **+**  | [**2026/02**](./2026/02/) | 
 | **3**  | Foggy Forest         |  **+**  |  **+**  | [**2026/03**](./2026/03/) | 
+| **4**  | Perilous Pier        |  **+**  |  **+**  | [**2026/04**](./2026/04/) | 
