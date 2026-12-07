@@ -57,12 +57,12 @@ func backspace(args ...string) instruction {
 	}
 }
 
-func next(input int, instructions []instruction, seen map[int]bool) {
+func dfs(input int, instructions []instruction, seen map[int]bool) {
 	seen[input] = true
 	for _, instruction := range instructions {
 		output := instruction(input)
 		if output <= 9999 && !seen[output] {
-			next(output, instructions, seen)
+			dfs(output, instructions, seen)
 		}
 	}
 }
@@ -73,7 +73,7 @@ func main() {
 		os.Exit(-1)
 	}
 
-	rawInsuctions := strings.Split(strings.TrimSpace(string(f)), " ")
+	rawInstructions := strings.Split(strings.TrimSpace(string(f)), " ")
 	registry := map[*regexp.Regexp]func(...string) instruction{
 		regexp.MustCompile(`^\[(\d+)\]$`):        insert,
 		regexp.MustCompile(`^\[\*(\d+)\]$`):      multiply,
@@ -83,9 +83,9 @@ func main() {
 		regexp.MustCompile(`^\[bksp\]$`):         backspace,
 	}
 
-	instructions := make([]instruction, 0, len(rawInsuctions))
+	instructions := make([]instruction, 0, len(rawInstructions))
 	for regex, constructor := range registry {
-		for _, rawInstruction := range rawInsuctions {
+		for _, rawInstruction := range rawInstructions {
 			if match := regex.FindStringSubmatch(rawInstruction); match != nil {
 				instructions = append(instructions, constructor(match[1:]...))
 			}
@@ -94,7 +94,7 @@ func main() {
 
 	result := 0
 	numbers := map[int]bool{}
-	next(0, instructions, numbers)
+	dfs(0, instructions, numbers)
 	for number := range numbers {
 		result += number
 	}

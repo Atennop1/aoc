@@ -63,7 +63,7 @@ func main() {
 		os.Exit(-1)
 	}
 
-	rawInsuctions := strings.Split(strings.TrimSpace(string(f)), " ")
+	rawInstructions := strings.Split(strings.TrimSpace(string(f)), " ")
 	registry := map[*regexp.Regexp]func(...string) instruction{
 		regexp.MustCompile(`^\[(\d+)\]$`):        insert,
 		regexp.MustCompile(`^\[\*(\d+)\]$`):      multiply,
@@ -73,9 +73,9 @@ func main() {
 		regexp.MustCompile(`^\[bksp\]$`):         backspace,
 	}
 
-	instructions := make([]instruction, 0, len(rawInsuctions))
+	instructions := make([]instruction, 0, len(rawInstructions))
 	for regex, constructor := range registry {
-		for _, rawInstruction := range rawInsuctions {
+		for _, rawInstruction := range rawInstructions {
 			if match := regex.FindStringSubmatch(rawInstruction); match != nil {
 				instructions = append(instructions, constructor(match[1:]...))
 			}
