@@ -31,4 +31,6 @@ My second Advent of Code. Solving now, very excited.
 | **2**  | Fulminating Farmland |    +    |    +    | [**2026/02**](./2026/02/) | 
 | **3**  | Foggy Forest         |    +    |    +    | [**2026/03**](./2026/03/) | 
 | **4**  | Perilous Pier        |    +    |    +    | [**2026/04**](./2026/04/) | 
-| **4**  | Rhytmic Factory      |    +    |    +    | [**2026/05**](./2026/05/) | 
+| **5**  | Rhytmic Factory      |    +    |    +    | [**2026/05**](./2026/05/) | 
+| **6**  | Obscured Airfield    |    +    |    -    | [**2026/06**](./2026/06/) | 
+| **7**  | Lava Flows           |    +    |    -    | [**2026/07**](./2026/07/) | 
