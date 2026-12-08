@@ -34,3 +34,4 @@ My second Advent of Code. Solving now, very excited.
 | **5**  | Rhytmic Factory      |    +    |    +    | [**2026/05**](./2026/05/) | 
 | **6**  | Obscured Airfield    |    +    |    -    | [**2026/06**](./2026/06/) | 
 | **7**  | Lava Flows           |    +    |    -    | [**2026/07**](./2026/07/) | 
+| **8**  | Word Pass            |    +    |    -    | [**2026/08**](./2026/08/) | 

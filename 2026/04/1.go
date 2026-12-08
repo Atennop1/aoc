@@ -16,11 +16,11 @@ func main() {
 	lines := make([]string, 0)
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
-		if scanner.Err() != nil {
-			os.Exit(-1)
-		}
-
 		lines = append(lines, scanner.Text())
+	}
+
+	if scanner.Err() != nil {
+		os.Exit(-1)
 	}
 
 	result := 0

@@ -36,10 +36,6 @@ func main() {
 	nodes := make(map[int]*node)
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
-		if scanner.Err() != nil {
-			os.Exit(-1)
-		}
-
 		add := func(input string) *node {
 			id, _ := strconv.Atoi(input)
 			if n := nodes[id]; n != nil {
@@ -63,6 +59,10 @@ func main() {
 			left.neighbours = append(left.neighbours, right)
 			right.neighbours = append(right.neighbours, left)
 		}
+	}
+
+	if scanner.Err() != nil {
+		os.Exit(-1)
 	}
 
 	corners := make([]*node, 0)

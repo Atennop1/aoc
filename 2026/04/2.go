@@ -16,11 +16,11 @@ func main() {
 	line := ""
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
-		if scanner.Err() != nil {
-			os.Exit(-1)
-		}
-
 		line += scanner.Text()
+	}
+
+	if scanner.Err() != nil {
+		os.Exit(-1)
 	}
 
 	for period := 1; period <= len(line); period++ {
@@ -42,7 +42,7 @@ func main() {
 					break
 				}
 			}
-			
+
 			if !valid {
 				break
 			}

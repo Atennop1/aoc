@@ -53,10 +53,6 @@ func main() {
 	points := make(map[string]point)
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
-		if scanner.Err() != err {
-			os.Exit(-1)
-		}
-
 		if strings.Contains(scanner.Text(), " is at ") {
 			splitted := strings.Split(scanner.Text(), " is at ")
 			coords := strings.Split(splitted[1], ",")
@@ -96,6 +92,10 @@ func main() {
 			offsetX:  offsetX,
 			offsetY:  offsetY,
 		}
+	}
+
+	if scanner.Err() != err {
+		os.Exit(-1)
 	}
 
 	calculate("SHOVEL", points)

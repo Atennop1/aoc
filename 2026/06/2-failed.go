@@ -1,5 +1,6 @@
 // failed solution which produces 17 possible answers but not a concrete one
 // right approach would be to pick some corner as (0, 0) and propagate coords further, but i didn't come up with it and lost
+
 package main
 
 import (
@@ -57,10 +58,6 @@ func main() {
 	nodes := make(map[int]*node)
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
-		if scanner.Err() != nil {
-			os.Exit(-1)
-		}
-
 		add := func(input string) *node {
 			id, _ := strconv.Atoi(input)
 			if n := nodes[id]; n != nil {
@@ -84,6 +81,10 @@ func main() {
 			left.neighbours = append(left.neighbours, right)
 			right.neighbours = append(right.neighbours, left)
 		}
+	}
+
+	if scanner.Err() != nil {
+		os.Exit(-1)
 	}
 
 	anchors := map[*node][2]int{

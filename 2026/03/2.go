@@ -19,16 +19,16 @@ func main() {
 
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
-		if scanner.Err() != nil {
-			os.Exit(-1)
-		}
-
 		size++
 		for i, c := range scanner.Text() {
 			if c == '#' {
 				grid[i] = append(grid[i], size-1)
 			}
 		}
+	}
+
+	if scanner.Err() != nil {
+		os.Exit(-1)
 	}
 
 	result := 0
