@@ -36,3 +36,4 @@ My second Advent of Code. Solving now, very excited.
 | **7**  | Lava Flows           |    +    |    -    | [**2026/07**](./2026/07/) | 
 | **8**  | Word Pass            |    +    |    -    | [**2026/08**](./2026/08/) | 
 | **9**  | Peaceful Parlor      |    +    |    -    | [**2026/09**](./2026/09/) | 
+| **10** | Icy Expanse          |    +    |    -    | [**2026/10**](./2026/10/) | 
