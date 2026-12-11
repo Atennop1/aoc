@@ -1,4 +1,4 @@
-// this solution is incorrect, it hangs indefinitely, seems like there is something more complex than bruteforcing shit
+// failed solution which hangs indefinitely, seems like there is something more complex than bruteforcing shit
 
 package main
 
