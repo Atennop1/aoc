@@ -4,7 +4,7 @@ This repository contains my solutions to Advent of Code problems throughout the 
 
 ### 2025 progress
 
-My first Advent of Code. Solved _almost_ everything but failed on 9th day because of a huge difficulty spike.
+It was my first Advent of Code. I solved _almost_ everything but failed on 9th day because of a huge difficulty spike.
 
 | Day    | Puzzle Name         | Part 1  | Part 2  | Solution                  |
 | :----- | :------------------ | :-----: | :-----: | :------------------------ | 
@@ -23,18 +23,20 @@ My first Advent of Code. Solved _almost_ everything but failed on 9th day becaus
 
 ### 2026 progress
 
-My second Advent of Code. Solving now, very excited.
+It was my second Advent of Code. I liked it, but the second half was very hard, harder than the previous year. Second parts of the puzzles 
+were a huge time sink, and by 12th day I got really exhausted, and already wanted to work on an actual software. 
 
-| Day    | Puzzle Name          | Part 1  | Part 2  | Solution                  |
-| :----- | :------------------- | :-----: | :-----: | :------------------------ | 
-| **1**  | Dusty Shed           |    +    |    +    | [**2026/01**](./2026/01/) | 
-| **2**  | Fulminating Farmland |    +    |    +    | [**2026/02**](./2026/02/) | 
-| **3**  | Foggy Forest         |    +    |    +    | [**2026/03**](./2026/03/) | 
-| **4**  | Perilous Pier        |    +    |    +    | [**2026/04**](./2026/04/) | 
-| **5**  | Rhytmic Factory      |    +    |    +    | [**2026/05**](./2026/05/) | 
-| **6**  | Obscured Airfield    |    +    |    -    | [**2026/06**](./2026/06/) | 
-| **7**  | Lava Flows           |    +    |    -    | [**2026/07**](./2026/07/) | 
-| **8**  | Word Pass            |    +    |    -    | [**2026/08**](./2026/08/) | 
-| **9**  | Peaceful Parlor      |    +    |    -    | [**2026/09**](./2026/09/) | 
-| **10** | Icy Expanse          |    +    |    -    | [**2026/10**](./2026/10/) | 
-| **11** | Sprawling Warehouse  |    +    |    -    | [**2026/11**](./2026/11/) | 
+| Day    | Puzzle Name           | Part 1  | Part 2  | Solution                  |
+| :----- | :-------------------- | :-----: | :-----: | :------------------------ | 
+| **1**  | Dusty Shed            |    +    |    +    | [**2026/01**](./2026/01/) | 
+| **2**  | Fulminating Farmland  |    +    |    +    | [**2026/02**](./2026/02/) | 
+| **3**  | Foggy Forest          |    +    |    +    | [**2026/03**](./2026/03/) | 
+| **4**  | Perilous Pier         |    +    |    +    | [**2026/04**](./2026/04/) | 
+| **5**  | Rhytmic Factory       |    +    |    +    | [**2026/05**](./2026/05/) | 
+| **6**  | Obscured Airfield     |    +    |    -    | [**2026/06**](./2026/06/) | 
+| **7**  | Lava Flows            |    +    |    -    | [**2026/07**](./2026/07/) | 
+| **8**  | Word Pass             |    +    |    -    | [**2026/08**](./2026/08/) | 
+| **9**  | Peaceful Parlor       |    +    |    -    | [**2026/09**](./2026/09/) | 
+| **10** | Icy Expanse           |    +    |    -    | [**2026/10**](./2026/10/) | 
+| **11** | Sprawling Warehouse   |    +    |    -    | [**2026/11**](./2026/11/) | 
+| **12** | Unfathomable Workshop |    -    |         |                           | 
